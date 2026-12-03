@@ -1,0 +1,10 @@
+# The rows every test starts with: `cybertrain test` loads every file of
+# test/fixtures/ before each test, and articles(:one) answers the first.
+
+one:
+  title: MyString
+  body: MyText
+
+two:
+  title: MyString
+  body: MyText

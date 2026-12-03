@@ -1,0 +1,18 @@
+<h1>Article</h1>
+
+<p>
+  <strong>Title:</strong>
+  <%= @article.title %>
+</p>
+
+<p>
+  <strong>Body:</strong>
+  <%= @article.body %>
+</p>
+
+<p>
+  <%= link_to "Edit this article", edit_article_path(@article) %> |
+  <%= link_to "Back to articles", articles_path %>
+</p>
+
+<%= button_to "Destroy this article", article_path(@article), method: :delete %>
